@@ -5,8 +5,9 @@ import view.View;
 public class App {
 
     public static void main(String[] args) throws Exception {
-        int choix=View.Menu();
+        int choix;
         do {
+               choix=View.Menu();
            switch (choix) {
             case 1:
                 int erreur=0;
@@ -21,7 +22,7 @@ public class App {
                     erreur++;
                    System.out.println("Le tarif doit etre positif et non nul");
                 }
-                if (erreur!=0) {
+                if (erreur==0) {
                     
                     boolean result= VehiculeService.Ajouter(vehicule);
                     if (result) {

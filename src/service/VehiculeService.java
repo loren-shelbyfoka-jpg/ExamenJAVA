@@ -30,10 +30,11 @@ public final class VehiculeService {
     }
     public static ArrayList<Vehicule> RechercheVmin(){
         ArrayList<Vehicule> Vmins= new ArrayList<Vehicule>();
-        Vehicule Vmin=vehicules.get(0);
+        
         if (vehicules.isEmpty()) {
             return null;
         } else {
+            Vehicule Vmin=vehicules.get(0);
              for (Vehicule veh : vehicules) {
             if (Vmin.getKilometrage()>veh.getKilometrage()) {
                 Vmin=veh;
